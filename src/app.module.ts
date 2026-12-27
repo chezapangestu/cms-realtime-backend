@@ -3,6 +3,7 @@ import { ConfigModule } from '@nestjs/config';
 import { PostsModule } from './posts/posts.module';
 import { RealtimeModule } from './realtime/realtime.module';
 import { SettingsModule } from './settings/settings.module';
+import { DonasiModule } from './donasi/donasi.module';
 
 @Module({
   imports: [
@@ -19,6 +20,7 @@ import { SettingsModule } from './settings/settings.module';
     RealtimeModule,
     PostsModule,
     SettingsModule,
+    DonasiModule,
   ],
 })
 export class AppModule {}

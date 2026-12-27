@@ -23,6 +23,10 @@ export class RealtimeGateway {
   }
 
   emitSettingsUpdate(settings: any) {
-    this.server.emit('settings:update', settings);
+    this.server.emit("settings:update", settings);
+  }
+
+  emitDonasiUpdate(record: any) {
+    this.server.emit("donasi:update", record);
   }
 }
